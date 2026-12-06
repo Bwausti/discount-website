@@ -1,7 +1,7 @@
 <footer class="dm-footer">
   <div class="dm-footer__inner">
     <div class="dm-footer__brand">
-      <img src="{{ 'logo.png' | asset_url }}" alt="Discount Mattress" width="210" height="36" loading="lazy">
+      <a class="dm-footer__wordmark" href="{{ routes.root_url }}">Discount Mattress</a>
       <p>Better sleep starts with the right fit. Shop leading brands online or get local help in Bowling Green.</p>
       <div class="dm-footer__actions">
         <a href="{{ routes.collections_url }}/all">Shop mattresses</a>
@@ -58,11 +58,11 @@
 <style>
   .dm-footer { padding: 68px 22px 26px; background: #101d32; color: #fff; }
   .dm-footer__inner { display: grid; grid-template-columns: minmax(280px,1.15fr) minmax(310px,1fr) minmax(260px,.8fr); gap: 64px; max-width: 1180px; margin: 0 auto; }
-  .dm-footer__brand img { display: block; width: auto; max-width: 210px; height: 36px; object-fit: contain; object-position: left center; filter: brightness(0) invert(1); }
-  .dm-footer__brand > p { max-width: 420px; margin: 22px 0; color: #b8c4d3; font-size: 14px; line-height: 1.65; }
+  .dm-footer__wordmark { color: #ffffff; display: inline-block; font-size: 24px; font-weight: 850; letter-spacing: -.035em; line-height: 1; text-decoration: none; }
+  .dm-footer__brand > p { max-width: 420px; margin: 22px 0; color: #b8c4d3; font-size: 15px; line-height: 1.65; }
   .dm-footer__actions { display: flex; flex-wrap: wrap; gap: 9px; }
-  .dm-footer__actions a { padding: 10px 14px; border-radius: 8px; background: #c9233b; color: #fff; font-size: 12px; font-weight: 800; text-decoration: none; }
-  .dm-footer__actions a.is-secondary { background: rgba(255,255,255,.09); }
+  .dm-footer__actions a { padding: 11px 15px; border-radius: 7px; background: #f2b705; color: #162b49; font-size: 12px; font-weight: 800; text-decoration: none; }
+  .dm-footer__actions a.is-secondary { background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.2); color: #ffffff; }
   .dm-footer__nav { display: grid; grid-template-columns: repeat(2,1fr); gap: 42px; }
   .dm-footer h2 { margin: 0 0 18px; color: #fff; font-size: 11px; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
   .dm-footer__nav a { display: block; width: fit-content; margin: 0 0 11px; color: #b8c4d3; font-size: 13px; text-decoration: none; }

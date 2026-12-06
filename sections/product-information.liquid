@@ -4,11 +4,15 @@
   assign product_title_downcase = closest.product.title | downcase
   assign is_helix_luxe = false
   assign is_bedgear_m3 = false
+  assign is_puffy_product = false
   if closest.product.vendor == 'Helix' and closest.product.type == 'Mattress' and product_title_downcase contains 'luxe'
     assign is_helix_luxe = true
   endif
   if closest.product.handle == 'bedgear-m3'
     assign is_bedgear_m3 = true
+  endif
+  if closest.product.vendor == 'Puffy'
+    assign is_puffy_product = true
   endif
 %}
 
@@ -23,7 +27,7 @@
     padding: 10px 16px;
     font-weight: 700;
     font-size: 13px;
-    border: 2px solid #d1d5db;
+    border: 1px solid #c9cfd7;
     border-radius: 8px;
     transition: all 0.15s ease;
     background: white;
@@ -39,7 +43,7 @@
     box-shadow: 0 2px 8px rgba(0,0,0,0.15);
   }
   .quantity-selector {
-    border: 2px solid #d1d5db;
+    border: 1px solid #c9cfd7;
     border-radius: 8px;
     overflow: hidden;
   }
@@ -76,15 +80,25 @@
     text-transform: uppercase !important;
   }
 
-  /* Discount Mattress brand colors - override primary button from black to navy */
+  /* Discount Mattress primary purchase action */
   .button.add-to-cart-button,
-  .shopify-payment-button__button--unbranded,
   .btn-primary,
   [data-type="add-to-cart"] .button {
-    background-color: #162b49 !important;
-    border-color: #162b49 !important;
+    background-color: #f2b705 !important;
+    border-color: #f2b705 !important;
+    color: #162b49 !important;
   }
   .button.add-to-cart-button:hover,
+  [data-type="add-to-cart"] .button:hover {
+    background-color: #e5aa00 !important;
+    border-color: #e5aa00 !important;
+  }
+
+  .shopify-payment-button__button--unbranded {
+    background-color: #162b49 !important;
+    border-color: #162b49 !important;
+    color: #ffffff !important;
+  }
   .shopify-payment-button__button--unbranded:hover {
     background-color: #1e3a5f !important;
     border-color: #1e3a5f !important;
@@ -118,6 +132,26 @@
   .pdp-financing-btn:hover { transform: translateY(-1px); background: #f8d887; box-shadow: 0 7px 16px rgba(0,0,0,.2); }
   .pdp-financing-btn span { font-size: 18px; line-height: 1; }
   .pdp-financing-disclosure { margin: 10px 0 0; color: #aebed0; font-size: 9px; line-height: 1.35; text-align: center; }
+
+  /* Consistent, quiet frame for product photography */
+  .product-information__media .product-media-container:not(.dialog-zoomed-gallery *) {
+    background: #f7f6f1;
+    border: 1px solid #d9d5cc;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  /* Keep Puffy galleries compact while preserving the complete originals in zoom. */
+  .product-information--puffy media-gallery {
+    --gallery-aspect-ratio: 4 / 3;
+  }
+  .product-information--puffy
+    .product-media-container:not(.dialog-zoomed-gallery *)
+    .product-media--portrait
+    .product-media__image {
+    object-fit: cover;
+    object-position: center top;
+  }
 
   /* Helix Luxe PDP purchase hierarchy */
   .product-information--helix-luxe {
@@ -185,10 +219,10 @@
   }
   .product-information--helix-luxe .variant-option__select-wrapper {
     min-height: 62px;
-    border: 1.5px solid #b9c7d7;
-    border-radius: 11px;
+    border: 1px solid #b9c7d7;
+    border-radius: 9px;
     background: #fff;
-    box-shadow: 0 4px 14px rgba(22,43,73,.07);
+    box-shadow: 0 3px 10px rgba(22,43,73,.05);
   }
   .product-information--helix-luxe .variant-option__select {
     min-height: 62px;
@@ -202,8 +236,8 @@
     margin-top: 0;
   }
   .product-information--helix-luxe .product-information__media .product-media-container:not(.dialog-zoomed-gallery *) {
-    border: 1.5px solid #cbd6e2;
-    border-radius: 14px;
+    border: 1px solid #cbd6e2;
+    border-radius: 10px;
     background: #fff;
     box-shadow: 0 8px 24px rgba(22,43,73,.08);
   }
@@ -460,6 +494,7 @@
   section_id: section.id,
   settings: section.settings,
   is_helix_luxe: is_helix_luxe,
+  is_puffy_product: is_puffy_product,
   media_gallery: media_gallery,
   product_details: product_details,
   additional_blocks: additional_blocks
@@ -478,7 +513,7 @@
     border-radius: calc(
       var(--style-border-radius-buttons-primary) + min(var(--padding-sm), var(--style-border-radius-buttons-primary))
     );
-    box-shadow: var(--shadow-popover);
+    box-shadow: 0 12px 34px rgba(22,43,73,.18);
     padding: var(--padding-sm);
     /* Layout styling */
     display: flex;
@@ -576,10 +611,10 @@
   /* Mobile adjustments */
   @media screen and (max-width: 749px) {
     .sticky-add-to-cart__bar {
-      bottom: 0;
-      width: 100%;
-      max-width: none;
-      border-radius: 0;
+      bottom: calc(66px + env(safe-area-inset-bottom));
+      width: calc(100% - 24px);
+      max-width: 620px;
+      border-radius: 10px;
 
       &::before {
         --border: 1px;

@@ -9,20 +9,19 @@
       @media (max-width: 480px) { section#brands { padding: 30px 14px !important; } }
 
       .brand-feature-card {
-        display: flex; flex-direction: column; border-radius: 8px; border: 1px solid #e2e8f0;
+        display: flex; flex-direction: column; border-radius: 10px; border: 1px solid #d9d5cc;
         background: white; overflow: hidden; text-decoration: none;
-        box-shadow: 0 1px 3px rgba(0,0,0,0.04);
-        transition: transform 0.2s, box-shadow 0.2s;
+        transition: transform 0.2s, box-shadow 0.2s, border-color .2s;
       }
-      .brand-feature-card:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.08); }
+      .brand-feature-card:hover { border-color: #aab2bd; transform: translateY(-2px); box-shadow: 0 10px 26px rgba(22,43,73,0.09); }
       .brand-feature-image {
         position: relative; height: 130px; overflow: hidden;
-        display: flex; align-items: center; justify-content: center;
+        display: flex; align-items: center; justify-content: center; border-bottom: 1px solid #d9d5cc;
       }
       .brand-feature-image img.bg {
         position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
       }
-      .brand-feature-image .overlay {
+      .brand-feature-overlay {
         position: absolute; inset: 0;
         background: linear-gradient(to top, rgba(0,0,0,0.45), rgba(0,0,0,0.1));
       }
@@ -30,8 +29,8 @@
         position: relative; z-index: 1;
         display: flex; align-items: center; justify-content: center;
         max-width: 160px; height: 48px;
-        background: white; border-radius: 6px; padding: 6px 12px;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        background: white; border: 1px solid rgba(22,43,73,.14); border-radius: 7px; padding: 6px 12px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.10);
       }
       .brand-feature-logo { max-height: 34px; max-width: 100%; width: auto; height: auto; object-fit: contain; }
       .brand-feature-body { padding: 14px 18px; flex: 1; display: flex; flex-direction: column; }
@@ -46,17 +45,16 @@
       @media (min-width: 1024px) { .brand-secondary-grid { grid-template-columns: repeat(4, 1fr); } }
       .brand-secondary-card {
         display: flex; align-items: center; justify-content: center;
-        height: 64px; border-radius: 8px; border: 1px solid #e2e8f0;
+        height: 64px; border-radius: 10px; border: 1px solid #d9d5cc;
         background: white; padding: 12px; text-decoration: none;
-        box-shadow: 0 1px 3px rgba(0,0,0,0.04);
-        transition: transform 0.2s, box-shadow 0.2s;
+        transition: transform 0.2s, box-shadow 0.2s, border-color .2s;
       }
-      .brand-secondary-card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+      .brand-secondary-card:hover { border-color: #aab2bd; transform: translateY(-2px); box-shadow: 0 7px 18px rgba(22,43,73,0.08); }
       .brand-secondary-logo { max-height: 32px; max-width: 100%; width: auto; height: auto; object-fit: contain; }
     </style>
 
     <div style="margin-bottom: 8px;">
-        <p style="font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.22em; color: #cf2333; margin: 0 0 8px 0;">Brands</p>
+        <p style="font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.22em; color: #966900; margin: 0 0 8px 0;">Brands</p>
         <h2 style="font-size: clamp(26px, 4vw, 38px); font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.02em; margin: 0;">Names you know, local service you trust.</h2>
       </div>
 
@@ -67,7 +65,7 @@
       <a href="{{ routes.collections_url }}/helix" class="brand-feature-card">
         <div class="brand-feature-image">
           <img src="{{ 'dm-helix-midnight-luxe-bg.jpg' | asset_url }}" alt="" class="bg" style="object-position: center 55%;" width="1200" height="750" loading="lazy">
-          <div class="overlay"></div>
+          <div class="brand-feature-overlay"></div>
           <div class="brand-feature-logo-wrap">
             <img src="{{ 'logo-helix.png' | asset_url }}" alt="Helix" class="brand-feature-logo" width="320" height="100" loading="lazy">
           </div>
@@ -79,14 +77,14 @@
             <span class="brand-feature-tag">Core, Luxe, and Elite</span>
             <span class="brand-feature-tag">ErgoAlign support</span>
           </div>
-          <p style="font-size: 12px; font-weight: 800; color: #cf2333; margin-top: 10px;">Browse Helix →</p>
+          <p style="font-size: 12px; font-weight: 800; color: #162b49; margin-top: 10px;">Browse Helix →</p>
         </div>
       </a>
 
       <a href="{{ routes.collections_url }}/puffy" class="brand-feature-card">
         <div class="brand-feature-image">
-          <img src="{{ 'hero-couple.jpg' | asset_url }}" alt="" class="bg" style="object-position: center 55%;" width="1200" height="750" loading="lazy">
-          <div class="overlay"></div>
+          <img src="{{ 'puffy-monarch-card.jpg' | asset_url }}" alt="" class="bg" style="object-position: center 55%;" width="390" height="480" loading="lazy">
+          <div class="brand-feature-overlay"></div>
           <div class="brand-feature-logo-wrap">
             <img src="{{ 'logo-puffy.png' | asset_url }}" alt="Puffy" class="brand-feature-logo" width="320" height="100" loading="lazy">
           </div>
@@ -98,14 +96,14 @@
             <span class="brand-feature-tag">Foam and hybrid choices</span>
             <span class="brand-feature-tag">Cooling comfort</span>
           </div>
-          <p style="font-size: 12px; font-weight: 800; color: #cf2333; margin-top: 10px;">Browse Puffy →</p>
+          <p style="font-size: 12px; font-weight: 800; color: #162b49; margin-top: 10px;">Browse Puffy →</p>
         </div>
       </a>
 
       <a href="{{ routes.collections_url }}/dreamcloud" class="brand-feature-card">
         <div class="brand-feature-image">
-          <img src="{{ 'dm-dreamcloud-bg.webp' | asset_url }}" alt="" class="bg" style="object-position: center 50%; transform: scale(2.8);" width="1200" height="750" loading="lazy">
-          <div class="overlay"></div>
+          <img src="{{ 'dreamcloud-premier-card.jpg' | asset_url }}" alt="" class="bg" style="object-position: center 50%;" width="600" height="450" loading="lazy">
+          <div class="brand-feature-overlay"></div>
           <div class="brand-feature-logo-wrap">
             <img src="{{ 'logo-dreamcloud.png' | asset_url }}" alt="DreamCloud" class="brand-feature-logo" width="320" height="100" loading="lazy">
           </div>
@@ -117,7 +115,7 @@
             <span class="brand-feature-tag">Hybrid and memory foam</span>
             <span class="brand-feature-tag">Classic to Ultra</span>
           </div>
-          <p style="font-size: 12px; font-weight: 800; color: #cf2333; margin-top: 10px;">Browse DreamCloud →</p>
+          <p style="font-size: 12px; font-weight: 800; color: #162b49; margin-top: 10px;">Browse DreamCloud →</p>
         </div>
       </a>
     </div>
@@ -151,7 +149,7 @@
 
     <!-- View all link -->
     <div style="text-align: center; margin-top: 20px;">
-      <a href="{{ routes.collections_url }}" style="display: inline-block; background: #162b49; color: white; padding: 14px 40px; border-radius: 8px; text-decoration: none; font-weight: 800; font-size: 15px;">All Brands</a>
+      <a href="{{ routes.collections_url }}" style="display: inline-block; background: #162b49; color: white; padding: 14px 40px; border-radius: 7px; text-decoration: none; font-weight: 800; font-size: 15px;">All Brands</a>
     </div>
 
   </div>

@@ -56,6 +56,16 @@
   if product.id == empty or product == blank
     assign onboarding = true
   endif
+
+  assign show_try_in_store_badge = false
+  assign product_vendor_downcase = product.vendor | downcase
+  assign product_title_downcase = product.title | downcase
+
+  if product_vendor_downcase == 'nectar' and product_title_downcase contains 'memory foam'
+    assign show_try_in_store_badge = true
+  elsif product_vendor_downcase == 'dreamcloud' and product_title_downcase contains 'hybrid'
+    assign show_try_in_store_badge = true
+  endif
 %}
 
 <product-card
@@ -110,6 +120,10 @@
       {% if block_settings.padding-block-end > 0 %}--zoom-out-padding-block-end: min(var(--padding-xs), {{ block_settings.padding-block-end | times: 0.7}}px);{% endif %}
     "
   >
+    {% if show_try_in_store_badge %}
+      <span class="try-in-store-badge">Try in store</span>
+    {% endif %}
+
     {{ children }}
 
     <a href="{{ variant_to_link.url }}" class="card-view-details">
@@ -127,33 +141,64 @@
     --cursor: pointer;
   }
 
+  .product-card__content {
+    position: relative;
+  }
+
+  .try-in-store-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 4;
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+    padding: 5px 9px;
+    border: 1px solid rgb(255 255 255 / 0.7);
+    border-radius: 999px;
+    color: #ffffff;
+    background: #162b49;
+    box-shadow: 0 4px 12px rgb(22 43 73 / 0.2);
+    font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 9px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    pointer-events: none;
+  }
+
   /* Product card — premium solid feel */
   .product-card {
-    border-radius: 12px;
-    border: 2px solid #d6d2c8;
+    border-radius: 10px;
+    border: 1px solid #d6d2c8;
     background: #ffffff;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    box-shadow: 0 2px 8px rgba(22,43,73,0.035);
     transition: box-shadow 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
     overflow: hidden;
   }
 
   @media (any-pointer: fine) {
     .product-card:hover {
-      box-shadow: 0 8px 28px rgba(0,0,0,0.13);
+      box-shadow: 0 10px 28px rgba(22,43,73,0.10);
       border-color: #bfb9ae;
       transform: translateY(-2px);
     }
   }
 
   /* Card gallery — zoom on hover */
-  .card-gallery,
+  .card-gallery {
+    background: #f7f6f1;
+    border-bottom: 1px solid #d6d2c8;
+    overflow: hidden;
+  }
+
   .product-card__image {
     overflow: hidden;
     transition: transform 0.3s ease;
   }
 
   @media (any-pointer: fine) {
-    .product-card:hover .card-gallery,
     .product-card:hover .product-card__image {
       transform: scale(1.03);
     }
@@ -167,7 +212,7 @@
     width: calc(100% - var(--padding-inline-end, 0px) - var(--padding-inline-start, 0px));
     margin: 12px auto 0;
     padding: 11px 16px;
-    border: 1.5px solid #162b49;
+    border: 1px solid #162b49;
     border-radius: 8px;
     font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
     font-size: 13px;

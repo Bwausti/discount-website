@@ -23,7 +23,7 @@
     }
 
     .complete-setup__eyebrow {
-      color: #cf2333;
+      color: #966900;
       font-size: 11px;
       font-weight: 800;
       letter-spacing: 0.18em;
@@ -55,8 +55,8 @@
 
     .complete-setup__card {
       background: #ffffff;
-      border: 1px solid #dedede;
-      border-radius: 12px;
+      border: 1px solid #d9d5cc;
+      border-radius: 10px;
       color: inherit;
       display: flex;
       flex-direction: column;
@@ -68,19 +68,32 @@
     }
 
     .complete-setup__card:hover {
-      border-color: #cf2333;
-      box-shadow: 0 8px 24px rgba(22, 43, 73, 0.1);
+      border-color: #9ba8b8;
+      box-shadow: 0 10px 28px rgba(22, 43, 73, 0.09);
       transform: translateY(-2px);
     }
 
     .complete-setup__card:focus-visible {
-      outline: 3px solid rgba(207, 35, 51, 0.35);
+      outline: 3px solid rgba(242, 183, 5, 0.38);
       outline-offset: 3px;
     }
 
     .complete-setup__icon {
-      font-size: 28px;
-      line-height: 1;
+      align-items: center;
+      background: #f4edd8;
+      border: 1px solid #e5d6ab;
+      border-radius: 8px;
+      color: #162b49;
+      display: inline-flex;
+      height: 42px;
+      justify-content: center;
+      width: 42px;
+    }
+
+    .complete-setup__icon svg {
+      fill: currentColor;
+      height: 20px;
+      width: 20px;
     }
 
     .complete-setup__name {
@@ -93,13 +106,13 @@
     .complete-setup__description {
       color: #64748b;
       flex-grow: 1;
-      font-size: 13px;
+      font-size: 14px;
       line-height: 1.6;
       margin: 0;
     }
 
     .complete-setup__cta {
-      color: #cf2333;
+      color: #7b5a08;
       font-size: 12px;
       font-weight: 800;
       letter-spacing: 0.08em;
@@ -138,21 +151,21 @@
 
       <div class="complete-setup__grid">
         <a class="complete-setup__card" href="{{ routes.collections_url }}/bedtech">
-          <span class="complete-setup__icon" aria-hidden="true">⚡</span>
+          <span class="complete-setup__icon" aria-hidden="true"><svg viewBox="0 0 20 20">{% render 'icon', icon: 'lightning_bolt' %}</svg></span>
           <h3 class="complete-setup__name">Adjustable Base</h3>
           <p class="complete-setup__description">Elevate your head or feet with zero-gravity positioning, massage, and under-bed lighting available on select models.</p>
           <p class="complete-setup__cta">Browse bases →</p>
         </a>
 
         <a class="complete-setup__card" href="{{ routes.root_url }}products/bedgear-dri-tec">
-          <span class="complete-setup__icon" aria-hidden="true">🛡️</span>
+          <span class="complete-setup__icon" aria-hidden="true"><svg viewBox="0 0 20 20">{% render 'icon', icon: 'lock' %}</svg></span>
           <h3 class="complete-setup__name">Mattress Protector</h3>
           <p class="complete-setup__description">Help keep your mattress clean with waterproof, breathable protection that is easy to wash.</p>
           <p class="complete-setup__cta">Add protection →</p>
         </a>
 
         <a class="complete-setup__card" href="{{ routes.collections_url }}/bedgear">
-          <span class="complete-setup__icon" aria-hidden="true">☁️</span>
+          <span class="complete-setup__icon" aria-hidden="true"><svg viewBox="0 0 20 20">{% render 'icon', icon: 'heart' %}</svg></span>
           <h3 class="complete-setup__name">Performance Pillows</h3>
           <p class="complete-setup__description">Choose cooling, adjustable-loft, or contoured support for a more comfortable night's sleep.</p>
           <p class="complete-setup__cta">Shop pillows →</p>

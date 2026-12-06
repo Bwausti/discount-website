@@ -276,18 +276,19 @@
     .dm-brand-collection--posh-and-lavish .dm-brand-hero h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; }
     .dm-brand-hero__intro { max-width: 590px; margin: 24px 0 0; color: inherit; font-size: clamp(16px, 1.45vw, 19px); line-height: 1.62; opacity: .82; }
     .dm-brand-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-    .dm-brand-button { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; gap: 9px; padding: 12px 21px; border: 1px solid transparent; border-radius: 999px; color: var(--brand-accent-ink); background: var(--brand-accent); font-size: 14px; font-weight: 850; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
+    .dm-brand-button { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; gap: 9px; padding: 12px 21px; border: 1px solid transparent; border-radius: 8px; color: var(--brand-accent-ink); background: var(--brand-accent); font-size: 14px; font-weight: 850; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
     .dm-brand-button:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgb(0 0 0 / .14); }
     .dm-brand-button--secondary { color: inherit; background: transparent; border-color: color-mix(in srgb, currentColor 32%, transparent); }
     .dm-brand-button svg { width: 17px; height: 17px; }
     .dm-brand-hero__visual { position: relative; min-width: 0; }
-    .dm-brand-hero__frame { position: relative; overflow: hidden; min-height: 490px; border: 1px solid color-mix(in srgb, var(--brand-hero-ink) 22%, transparent); border-radius: 32px; background: color-mix(in srgb, var(--brand-hero-bg) 72%, white); box-shadow: 0 32px 80px rgb(0 0 0 / .18); }
+    .dm-brand-hero__frame { position: relative; overflow: hidden; min-height: 490px; border: 1px solid color-mix(in srgb, var(--brand-hero-ink) 22%, transparent); border-radius: 10px; background: color-mix(in srgb, var(--brand-hero-bg) 72%, white); box-shadow: 0 24px 60px rgb(0 0 0 / .16); }
     .dm-brand-hero__frame img { display: block; width: 100%; height: 100%; min-height: 490px; object-fit: cover; }
     .dm-brand-hero__frame--contain img { object-fit: contain; padding: 7%; }
-    .dm-brand-collection--puffy .dm-brand-hero__frame img { object-position: center 36%; }
+    .dm-brand-collection--puffy .dm-brand-hero__frame { min-height: 0; aspect-ratio: 4 / 3; }
+    .dm-brand-collection--puffy .dm-brand-hero__frame img { position: absolute; inset: 0; min-height: 0; object-position: center top; }
     .dm-brand-collection--dreamcloud .dm-brand-hero__frame img { object-position: 61% center; }
     .dm-brand-collection--posh-and-lavish .dm-brand-hero__frame img { object-position: 68% center; }
-    .dm-brand-visual-note { position: absolute; left: 22px; right: 22px; bottom: 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 15px 17px; border: 1px solid rgb(255 255 255 / .55); border-radius: 16px; color: #16243a; background: rgb(255 255 255 / .9); box-shadow: 0 10px 30px rgb(0 0 0 / .13); backdrop-filter: blur(14px); }
+    .dm-brand-visual-note { position: absolute; left: 22px; right: 22px; bottom: 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 15px 17px; border: 1px solid rgb(255 255 255 / .55); border-radius: 9px; color: #16243a; background: rgb(255 255 255 / .9); box-shadow: 0 10px 30px rgb(0 0 0 / .13); backdrop-filter: blur(14px); }
     .dm-brand-visual-note strong { display: block; font-size: 13px; }
     .dm-brand-visual-note span { display: block; margin-top: 3px; color: #5d6877; font-size: 11px; }
     .dm-brand-visual-note__mark { display: grid !important; flex: 0 0 34px; width: 34px; height: 34px; place-items: center; border-radius: 50%; color: var(--brand-accent-ink) !important; background: var(--brand-accent); }
@@ -303,12 +304,15 @@
     .dm-brand-collection--posh-and-lavish :is(.dm-brand-edit h2, .dm-brand-shop-heading h2, .dm-brand-story h2) { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; }
     .dm-brand-edit__intro { margin: 0; color: #657080; font-size: 15px; line-height: 1.7; }
     .dm-brand-edit__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 18px; }
-    .dm-brand-card { position: relative; display: flex; min-width: 0; flex-direction: column; overflow: hidden; border: 1px solid #e1dfda; border-radius: 22px; color: var(--brand-ink); background: #fff; box-shadow: 0 12px 34px rgb(25 34 46 / .06); text-decoration: none; transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+    .dm-brand-card { position: relative; display: flex; min-width: 0; flex-direction: column; overflow: hidden; border: 1px solid #d9d5cc; border-radius: 10px; color: var(--brand-ink); background: #fff; box-shadow: 0 4px 14px rgb(25 34 46 / .045); text-decoration: none; transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
     .dm-brand-card:hover { transform: translateY(-5px); border-color: color-mix(in srgb, var(--brand-accent) 66%, #d6d2ca); box-shadow: 0 22px 50px rgb(25 34 46 / .12); }
-    .dm-brand-card__media { position: relative; aspect-ratio: 1.42 / 1; overflow: hidden; background: var(--brand-soft); }
+    .dm-brand-card__media { position: relative; aspect-ratio: 1.42 / 1; overflow: hidden; border-bottom: 1px solid #d9d5cc; background: var(--brand-soft); }
     .dm-brand-card__media img { display: block; width: 100%; height: 100%; object-fit: contain; padding: 8%; transition: transform .35s ease; }
+    .dm-brand-collection--puffy .dm-brand-card__media img { padding: 0; object-fit: cover; }
+    .dm-brand-collection--puffy .dm-brand-card__media--portrait img { object-position: center top; }
     .dm-brand-card:hover .dm-brand-card__media img { transform: scale(1.035); }
     .dm-brand-card__badge { position: absolute; top: 14px; left: 14px; z-index: 1; padding: 7px 10px; border-radius: 999px; color: var(--brand-accent-ink); background: var(--brand-accent); font-size: 9px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; }
+    .dm-brand-card__store-badge { position: absolute; top: 14px; right: 14px; z-index: 1; padding: 7px 10px; border: 1px solid rgb(255 255 255 / .68); border-radius: 999px; color: #fff; background: #162b49; box-shadow: 0 4px 12px rgb(22 43 73 / .2); font-size: 9px; font-weight: 900; letter-spacing: .09em; line-height: 1; text-transform: uppercase; }
     .dm-brand-card__body { display: flex; flex: 1; flex-direction: column; padding: 21px; }
     .dm-brand-card h3 { margin: 0; color: inherit; font-size: 21px; line-height: 1.15; letter-spacing: -.025em; }
     .dm-brand-card__note { margin: 10px 0 17px; color: #687382; font-size: 13px; line-height: 1.55; }
@@ -322,7 +326,7 @@
     .dm-brand-story h2 { margin: 0; color: var(--brand-ink); font-size: clamp(34px, 4vw, 56px); line-height: 1.03; letter-spacing: -.045em; text-wrap: balance; }
     .dm-brand-story__copy { margin: 22px 0 0; color: #626d7a; font-size: 16px; line-height: 1.75; }
     .dm-brand-story__points { display: grid; gap: 12px; }
-    .dm-brand-story__point { display: grid; grid-template-columns: auto 1fr; gap: 15px; align-items: center; padding: 18px; border: 1px solid color-mix(in srgb, var(--brand-accent) 24%, #ddd9d2); border-radius: 17px; color: var(--brand-ink); background: rgb(255 255 255 / .72); }
+    .dm-brand-story__point { display: grid; grid-template-columns: auto 1fr; gap: 15px; align-items: center; padding: 18px; border: 1px solid color-mix(in srgb, var(--brand-accent) 24%, #ddd9d2); border-radius: 10px; color: var(--brand-ink); background: rgb(255 255 255 / .72); }
     .dm-brand-story__point > .dm-brand-story__number { display: grid; width: 38px; height: 38px; margin-top: 0; place-items: center; border-radius: 12px; color: var(--brand-accent-ink); background: var(--brand-accent); font-size: 12px; font-weight: 900; line-height: 1; }
     .dm-brand-story__point strong { display: block; font-size: 14px; }
     .dm-brand-story__point span { display: block; margin-top: 3px; color: #6d7682; font-size: 12px; line-height: 1.45; }
@@ -330,10 +334,12 @@
     .dm-brand-shop-heading p { margin: 12px 0 0; color: #6a7480; font-size: 14px; }
     body:has(.dm-brand-collection) .product-grid-container { background: #fff; }
     body:has(.dm-brand-collection) .collection-wrapper { width: min(1320px, calc(100% - 48px)); margin-inline: auto; }
-    body:has(.dm-brand-collection) .product-grid__item { overflow: hidden; border: 1px solid #e2e0dc !important; border-radius: 18px; background: #fff; box-shadow: 0 8px 24px rgb(22 31 43 / .05); transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease; }
+    body:has(.dm-brand-collection) .product-grid__item { overflow: hidden; border: 1px solid #d9d5cc !important; border-radius: 10px; background: #fff; box-shadow: 0 4px 16px rgb(22 31 43 / .045); transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease; }
     body:has(.dm-brand-collection) .product-grid__item:hover { transform: translateY(-3px); border-color: #c9c6bf !important; box-shadow: 0 18px 38px rgb(22 31 43 / .11); }
     body:has(.dm-brand-collection) .product-grid__card { padding-bottom: 16px; }
     body:has(.dm-brand-collection) .product-grid__card > *:not(.card-gallery) { margin-inline: 16px; }
+    body:has(.dm-brand-collection--puffy) .product-grid .card-gallery { --gallery-aspect-ratio: 4 / 3 !important; }
+    body:has(.dm-brand-collection--puffy) .product-grid .product-media--portrait .product-media__image { object-position: center top; }
     body:has(.dm-brand-collection) .facets-controls-wrapper { border-top: 1px solid #e9e7e2; border-bottom: 1px solid #e9e7e2; }
     @media (max-width: 990px) {
       .dm-brand-hero__grid { min-height: auto; grid-template-columns: 1fr; gap: 38px; padding-block: 40px 52px; }
@@ -354,7 +360,7 @@
       .dm-brand-actions { margin-top: 24px; }
       .dm-brand-button { width: 100%; }
       .dm-brand-hero__frame, .dm-brand-hero__frame img { min-height: 340px; }
-      .dm-brand-hero__frame { border-radius: 22px; }
+      .dm-brand-hero__frame { border-radius: 9px; }
       .dm-brand-collection--dreamcloud .dm-brand-hero__frame img { object-position: 68% center; }
       .dm-brand-collection--posh-and-lavish .dm-brand-hero__frame img { object-position: 72% center; }
       .dm-brand-visual-note { left: 12px; right: 12px; bottom: 12px; padding: 12px 13px; }
@@ -365,14 +371,14 @@
       .dm-brand-edit__header { margin-bottom: 25px; }
       .dm-brand-edit h2, .dm-brand-shop-heading h2, .dm-brand-story h2 { font-size: 36px; }
       .dm-brand-edit__grid { grid-template-columns: 1fr; }
-      .dm-brand-card { border-radius: 18px; }
+      .dm-brand-card { border-radius: 9px; }
       .dm-brand-card__media { aspect-ratio: 1.55 / 1; }
       .dm-brand-story__points { grid-template-columns: 1fr; }
       .dm-brand-story__point { grid-template-columns: auto 1fr; }
       .dm-brand-shop-heading { padding: 52px 20px 18px; }
       body:has(.dm-brand-collection) .collection-wrapper { width: 100%; }
       body:has(.dm-brand-collection) .product-grid { padding-inline: 12px; }
-      body:has(.dm-brand-collection) .product-grid__item { border-radius: 13px; }
+      body:has(.dm-brand-collection) .product-grid__item { border-radius: 9px; }
       body:has(.dm-brand-collection) .product-grid__card > *:not(.card-gallery) { margin-inline: 11px; }
     }
   </style>
@@ -423,8 +429,18 @@
         {% for featured_handle in featured_handle_list %}
           {% assign featured_product = collection.products | where: 'handle', featured_handle | first %}
           {% if featured_product %}
+            {% liquid
+              assign show_try_in_store_badge = false
+              assign featured_vendor_downcase = featured_product.vendor | downcase
+              assign featured_title_downcase = featured_product.title | downcase
+              if featured_vendor_downcase == 'nectar' and featured_title_downcase contains 'memory foam'
+                assign show_try_in_store_badge = true
+              elsif featured_vendor_downcase == 'dreamcloud' and featured_title_downcase contains 'hybrid'
+                assign show_try_in_store_badge = true
+              endif
+            %}
             <a class="dm-brand-card" href="{{ featured_product.url }}">
-              <div class="dm-brand-card__media"><span class="dm-brand-card__badge">{{ featured_label_list[forloop.index0] }}</span>{% if featured_product.featured_image %}{{ featured_product.featured_image | image_url: width: 900 | image_tag: loading: 'lazy', widths: '360, 540, 720, 900', sizes: '(min-width: 990px) 30vw, 100vw', alt: featured_product.title }}{% endif %}</div>
+              <div class="dm-brand-card__media{% if brand_handle == 'puffy' and featured_product.featured_image.aspect_ratio < 1 %} dm-brand-card__media--portrait{% endif %}"><span class="dm-brand-card__badge">{{ featured_label_list[forloop.index0] }}</span>{% if show_try_in_store_badge %}<span class="dm-brand-card__store-badge">Try in store</span>{% endif %}{% if featured_product.featured_image %}{{ featured_product.featured_image | image_url: width: 900 | image_tag: loading: 'lazy', widths: '360, 540, 720, 900', sizes: '(min-width: 990px) 30vw, 100vw', alt: featured_product.title }}{% endif %}</div>
               <div class="dm-brand-card__body"><h3>{{ featured_product.title }}</h3><p class="dm-brand-card__note">{{ featured_note_list[forloop.index0] }}</p><div class="dm-brand-card__footer"><span class="dm-brand-card__price">From {{ featured_product.price_min | money_without_trailing_zeros }}</span><span class="dm-brand-card__arrow" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M3.5 9h10M10 5.5 13.5 9 10 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div>
             </a>
           {% endif %}

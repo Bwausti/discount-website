@@ -80,8 +80,21 @@
     transform: translateY(-2px);
   }
   .bg-card__icon {
-    font-size: 28px;
-    line-height: 1;
+    align-items: center;
+    background: rgba(255,255,255,.06);
+    border: 1px solid #3a4158;
+    border-radius: 8px;
+    color: #ffffff;
+    display: inline-flex;
+    height: 42px;
+    justify-content: center;
+    margin: 0;
+    width: 42px;
+  }
+  .bg-card__icon svg {
+    fill: currentColor;
+    height: 20px;
+    width: 20px;
   }
   .bg-card__badge {
     display: inline-block;
@@ -153,7 +166,7 @@
         <!-- On a mattress: show the other mattress tier. Accessories appear in the shared setup section. -->
         {% if closest.product.title contains "M3" %}
           <a href="/products/bedgear-m5" class="bg-card">
-            <p class="bg-card__icon">🌙</p>
+            <p class="bg-card__icon" aria-hidden="true"><svg viewBox="0 0 20 20">{% render 'icon', icon: 'heart' %}</svg></p>
             <span class="bg-card__badge neutral">Performance</span>
             <h3 class="bg-card__name">BedGear M5 Performance Mattress</h3>
             <p class="bg-card__desc">Step up to the M5 with premium cooling technology, zoned support layers, and a breathable performance cover.</p>
@@ -162,7 +175,7 @@
           </a>
         {% else %}
           <a href="/products/bedgear-m3" class="bg-card">
-            <p class="bg-card__icon">🌙</p>
+            <p class="bg-card__icon" aria-hidden="true"><svg viewBox="0 0 20 20">{% render 'icon', icon: 'heart' %}</svg></p>
             <span class="bg-card__badge neutral">Performance</span>
             <h3 class="bg-card__name">BedGear M3 Performance Mattress</h3>
             <p class="bg-card__desc">The M3 delivers 3-zone support, cooling gel memory foam, and a breathable cover at a more accessible price point.</p>
@@ -174,7 +187,7 @@
       {% elsif is_pillow %}
         <!-- On a pillow page: show both mattresses + protector -->
         <a href="/products/bedgear-m3" class="bg-card">
-          <p class="bg-card__icon">🌙</p>
+          <p class="bg-card__icon" aria-hidden="true"><svg viewBox="0 0 20 20">{% render 'icon', icon: 'heart' %}</svg></p>
           <span class="bg-card__badge neutral">Mattress</span>
           <h3 class="bg-card__name">BedGear M3 Performance Mattress</h3>
           <p class="bg-card__desc">3-zone support with cooling gel memory foam. Pairs perfectly with your BedGear pillow for a complete sleep system.</p>
@@ -183,7 +196,7 @@
         </a>
 
         <a href="/products/bedgear-m5" class="bg-card">
-          <p class="bg-card__icon">🌙</p>
+          <p class="bg-card__icon" aria-hidden="true"><svg viewBox="0 0 20 20">{% render 'icon', icon: 'heart' %}</svg></p>
           <span class="bg-card__badge neutral">Mattress</span>
           <h3 class="bg-card__name">BedGear M5 Performance Mattress</h3>
           <p class="bg-card__desc">Premium cooling and zoned support. The ultimate partner for your BedGear pillow.</p>
@@ -192,7 +205,7 @@
         </a>
 
         <a href="/products/bedgear-dri-tec" class="bg-card">
-          <p class="bg-card__icon">🛡️</p>
+          <p class="bg-card__icon" aria-hidden="true"><svg viewBox="0 0 20 20">{% render 'icon', icon: 'lock' %}</svg></p>
           <span class="bg-card__badge neutral">Protection</span>
           <h3 class="bg-card__name">Dri-Tec Mattress Protector</h3>
           <p class="bg-card__desc">Protect your mattress. Waterproof, breathable, machine-washable.</p>
@@ -203,7 +216,7 @@
       {% elsif is_protector %}
         <!-- On the protector page: show both mattresses + pillows -->
         <a href="/products/bedgear-m3" class="bg-card">
-          <p class="bg-card__icon">🌙</p>
+          <p class="bg-card__icon" aria-hidden="true"><svg viewBox="0 0 20 20">{% render 'icon', icon: 'heart' %}</svg></p>
           <span class="bg-card__badge neutral">Mattress</span>
           <h3 class="bg-card__name">BedGear M3 Performance Mattress</h3>
           <p class="bg-card__desc">3-zone support, cooling gel memory foam — the protector fits perfectly.</p>
@@ -212,7 +225,7 @@
         </a>
 
         <a href="/products/bedgear-m5" class="bg-card">
-          <p class="bg-card__icon">🌙</p>
+          <p class="bg-card__icon" aria-hidden="true"><svg viewBox="0 0 20 20">{% render 'icon', icon: 'heart' %}</svg></p>
           <span class="bg-card__badge neutral">Mattress</span>
           <h3 class="bg-card__name">BedGear M5 Performance Mattress</h3>
           <p class="bg-card__desc">Premium cooling, zoned support — protected by Dri-Tec.</p>
@@ -221,7 +234,7 @@
         </a>
 
         <a href="{{ routes.collections_url }}/bedgear" class="bg-card">
-          <p class="bg-card__icon">🛏️</p>
+          <p class="bg-card__icon" aria-hidden="true"><svg viewBox="0 0 20 20">{% render 'icon', icon: 'heart' %}</svg></p>
           <span class="bg-card__badge neutral">Pillow</span>
           <h3 class="bg-card__name">Performance Pillows</h3>
           <p class="bg-card__desc">Storm cooling or Balance adjustable loft — complete your BedGear system.</p>
@@ -232,7 +245,7 @@
       {% else %}
         <!-- Fallback: show everything -->
         <a href="/products/bedgear-m3" class="bg-card">
-          <p class="bg-card__icon">🌙</p>
+          <p class="bg-card__icon" aria-hidden="true"><svg viewBox="0 0 20 20">{% render 'icon', icon: 'heart' %}</svg></p>
           <span class="bg-card__badge neutral">Mattress</span>
           <h3 class="bg-card__name">BedGear M3 Performance Mattress</h3>
           <p class="bg-card__desc">3-zone support, cooling gel memory foam.</p>
@@ -240,7 +253,7 @@
           <p class="bg-card__cta">View M3 →</p>
         </a>
         <a href="/products/bedgear-m5" class="bg-card">
-          <p class="bg-card__icon">🌙</p>
+          <p class="bg-card__icon" aria-hidden="true"><svg viewBox="0 0 20 20">{% render 'icon', icon: 'heart' %}</svg></p>
           <span class="bg-card__badge neutral">Mattress</span>
           <h3 class="bg-card__name">BedGear M5 Performance Mattress</h3>
           <p class="bg-card__desc">Premium cooling, zoned support.</p>
@@ -248,7 +261,7 @@
           <p class="bg-card__cta">View M5 →</p>
         </a>
         <a href="{{ routes.collections_url }}/bedgear" class="bg-card">
-          <p class="bg-card__icon">🛏️</p>
+          <p class="bg-card__icon" aria-hidden="true"><svg viewBox="0 0 20 20">{% render 'icon', icon: 'heart' %}</svg></p>
           <span class="bg-card__badge neutral">Pillow</span>
           <h3 class="bg-card__name">Performance Pillows</h3>
           <p class="bg-card__desc">Storm cooling or Balance adjustable loft.</p>
@@ -256,7 +269,7 @@
           <p class="bg-card__cta">Shop pillows →</p>
         </a>
         <a href="/products/bedgear-dri-tec" class="bg-card">
-          <p class="bg-card__icon">🛡️</p>
+          <p class="bg-card__icon" aria-hidden="true"><svg viewBox="0 0 20 20">{% render 'icon', icon: 'lock' %}</svg></p>
           <span class="bg-card__badge neutral">Protection</span>
           <h3 class="bg-card__name">Dri-Tec Mattress Protector</h3>
           <p class="bg-card__desc">Waterproof, breathable protection.</p>

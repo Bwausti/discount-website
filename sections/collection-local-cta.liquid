@@ -24,8 +24,21 @@
     gap: 8px;
   }
   .ccta__icon {
-    font-size: 24px;
-    line-height: 1;
+    align-items: center;
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.16);
+    border-radius: 8px;
+    color: #f2b705;
+    display: inline-flex;
+    height: 42px;
+    justify-content: center;
+    width: 42px;
+  }
+  .ccta__icon svg,
+  .ccta__btn svg {
+    fill: currentColor;
+    height: 18px;
+    width: 18px;
   }
   .ccta__message {
     font-size: 17px;
@@ -51,7 +64,7 @@
     align-items: center;
     gap: 6px;
     padding: 10px 20px;
-    border-radius: 6px;
+    border-radius: 7px;
     text-decoration: none;
     font-weight: 700;
     font-size: 14px;
@@ -85,7 +98,7 @@
 <div class="ccta">
   <div class="ccta__inner">
     <div class="ccta__text">
-      <span class="ccta__icon">🛏️</span>
+      <span class="ccta__icon" aria-hidden="true"><svg viewBox="0 0 20 20">{% render 'icon', icon: 'heart' %}</svg></span>
       <p class="ccta__message">
         Want to try before you buy?
         <small>Visit our Bowling Green showroom to compare models in person.</small>
@@ -93,10 +106,12 @@
     </div>
     <div class="ccta__actions">
       <a href="tel:12704951603" class="ccta__btn ccta__btn--call">
-        📞 Call Now
+        <svg viewBox="0 0 20 20" aria-hidden="true">{% render 'icon', icon: 'chat_bubble' %}</svg>
+        Call Now
       </a>
       <a href="https://maps.google.com/?q=1555+Campbell+Ln+Bowling+Green+KY+42104" class="ccta__btn ccta__btn--directions" target="_blank" rel="noopener">
-        🗺️ Get Directions
+        <svg viewBox="0 0 20 20" aria-hidden="true">{% render 'icon', icon: 'map_pin' %}</svg>
+        Get Directions
       </a>
     </div>
   </div>

@@ -1,0 +1,648 @@
+{
+  "generatedAt": "2026-08-12T00:00:00-05:00",
+  "policy": "Public selling prices on each brand D2C product page as observed on the verification date. Promotional selling prices are used when they are the price a consumer can pay directly.",
+  "summary": {
+    "mattressProducts": 62,
+    "mattressVariants": 379,
+    "directlyVerifiedVariants": 338,
+    "variantsNeedingReview": 41,
+    "directlyVerifiedProducts": 59,
+    "productsNeedingReview": 11,
+    "changedVerifiedVariants": 317,
+    "alreadyAccurateVerifiedVariants": 21
+  },
+  "sources": {
+    "Helix": "https://helixsleep.com/products/midnight",
+    "Puffy": "https://puffy.com/",
+    "Nectar": "https://www.nectarsleep.com/mattresses",
+    "DreamCloud": "https://www.dreamcloudsleep.com/mattresses",
+    "Bedgear": "https://bedgear.com/collections/mattresses",
+    "Naturepedic": "https://www.naturepedic.com/adult/mattresses/compare",
+    "PranaSleep": "https://pranasleep.com/products/karma-elite-2",
+    "Posh and Lavish": "https://www.poshandlavish.com/products",
+    "Jamison": "https://www.jamisonbedding.com/",
+    "Serta": "https://www.serta.com/collections/mattresses"
+  },
+  "products": [
+    {
+      "handle": "naturepedic-serenade",
+      "title": "Naturepedic Serenade",
+      "vendor": "Naturepedic",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.naturepedic.com/adult/mattresses/compare"
+    },
+    {
+      "handle": "puffy-royal-hybrid",
+      "title": "Puffy Royal Hybrid",
+      "vendor": "Puffy",
+      "totalVariants": 8,
+      "matchedVariants": 8,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://puffy.com/"
+    },
+    {
+      "handle": "puffy-monarch",
+      "title": "Puffy Monarch",
+      "vendor": "Puffy",
+      "totalVariants": 8,
+      "matchedVariants": 6,
+      "changedVariants": 4,
+      "reviewVariants": 2,
+      "sourceUrl": "https://puffy.com/"
+    },
+    {
+      "handle": "puffy-lux-hybrid",
+      "title": "Puffy Lux Hybrid",
+      "vendor": "Puffy",
+      "totalVariants": 8,
+      "matchedVariants": 0,
+      "changedVariants": 0,
+      "reviewVariants": 8,
+      "sourceUrl": "https://puffy.com/"
+    },
+    {
+      "handle": "puffy-lux",
+      "title": "Puffy Lux",
+      "vendor": "Puffy",
+      "totalVariants": 8,
+      "matchedVariants": 8,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://puffy.com/"
+    },
+    {
+      "handle": "puffy-cloud",
+      "title": "Puffy Cloud",
+      "vendor": "Puffy",
+      "totalVariants": 8,
+      "matchedVariants": 8,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://puffy.com/"
+    },
+    {
+      "handle": "helix-twilight-luxe",
+      "title": "Helix Twilight Luxe",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-twilight-elite",
+      "title": "Helix Twilight Elite",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-twilight",
+      "title": "Helix Twilight",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-sunset-elite",
+      "title": "Helix Sunset Elite",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-sunset-luxe",
+      "title": "Helix Sunset Luxe",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-plus-elite",
+      "title": "Helix Plus Elite",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-plus-luxe",
+      "title": "Helix Plus Luxe",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-plus",
+      "title": "Helix Plus",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-moonlight-elite",
+      "title": "Helix Moonlight Elite",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-moonlight-luxe",
+      "title": "Helix Moonlight Luxe",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-midnight-luxe",
+      "title": "Helix Midnight Luxe",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-moonlight",
+      "title": "Helix Moonlight",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-midnight-elite",
+      "title": "Helix Midnight Elite",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-midnight",
+      "title": "Helix Midnight",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-dusk-elite",
+      "title": "Helix Dusk Elite",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-dusk-luxe",
+      "title": "Helix Dusk Luxe",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-dusk",
+      "title": "Helix Dusk",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-dawn-elite",
+      "title": "Helix Dawn Elite",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "helix-dawn-luxe",
+      "title": "Helix Dawn Luxe",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "naturepedic-eos-pillow-top",
+      "title": "Naturepedic EOS Pillow Top",
+      "vendor": "Naturepedic",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 0,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.naturepedic.com/adult/mattresses/compare"
+    },
+    {
+      "handle": "helix-dawn",
+      "title": "Helix Dawn",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "naturepedic-eos-classic",
+      "title": "Naturepedic EOS Classic",
+      "vendor": "Naturepedic",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 0,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.naturepedic.com/adult/mattresses/compare"
+    },
+    {
+      "handle": "naturepedic-concerto-pillow-top",
+      "title": "Naturepedic Concerto Pillow Top",
+      "vendor": "Naturepedic",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.naturepedic.com/adult/mattresses/compare"
+    },
+    {
+      "handle": "bedgear-m5",
+      "title": "BedGear M5 Performance Mattress",
+      "vendor": "Bedgear",
+      "totalVariants": 6,
+      "matchedVariants": 3,
+      "changedVariants": 3,
+      "reviewVariants": 3,
+      "sourceUrl": "https://bedgear.com/collections/mattresses"
+    },
+    {
+      "handle": "bedgear-m3",
+      "title": "BedGear M3 Performance Mattress",
+      "vendor": "Bedgear",
+      "totalVariants": 6,
+      "matchedVariants": 3,
+      "changedVariants": 3,
+      "reviewVariants": 3,
+      "sourceUrl": "https://bedgear.com/collections/mattresses"
+    },
+    {
+      "handle": "helix-sunset",
+      "title": "Helix Sunset",
+      "vendor": "Helix",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://helixsleep.com/products/midnight"
+    },
+    {
+      "handle": "jamison-resort-foam-collection",
+      "title": "Jamison Resort Foam Collection",
+      "vendor": "Jamison",
+      "totalVariants": 6,
+      "matchedVariants": 1,
+      "changedVariants": 1,
+      "reviewVariants": 5,
+      "sourceUrl": "https://www.jamisonbedding.com/"
+    },
+    {
+      "handle": "jamison-autograph-collection",
+      "title": "Jamison Autograph Collection",
+      "vendor": "Jamison",
+      "totalVariants": 6,
+      "matchedVariants": 1,
+      "changedVariants": 1,
+      "reviewVariants": 5,
+      "sourceUrl": "https://www.jamisonbedding.com/"
+    },
+    {
+      "handle": "karma-elite-2-hybrid-super-cush",
+      "title": "Karma Elite 2 Hybrid Super Cush",
+      "vendor": "PranaSleep",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://pranasleep.com/products/karma-elite-2"
+    },
+    {
+      "handle": "karma-elite-2-hybrid-plush",
+      "title": "Karma Elite 2 Hybrid Plush",
+      "vendor": "PranaSleep",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://pranasleep.com/products/karma-elite-2"
+    },
+    {
+      "handle": "karma-elite-2-hybrid-firm",
+      "title": "Karma Elite 2 Hybrid Firm",
+      "vendor": "PranaSleep",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://pranasleep.com/products/karma-elite-2"
+    },
+    {
+      "handle": "providence-3-true-pillow-top",
+      "title": "Posh and Lavish Providence 3\" True Pillow Top",
+      "vendor": "Posh and Lavish",
+      "totalVariants": 6,
+      "matchedVariants": 5,
+      "changedVariants": 4,
+      "reviewVariants": 1,
+      "sourceUrl": "https://www.poshandlavish.com/products"
+    },
+    {
+      "handle": "providence",
+      "title": "Posh and Lavish Providence",
+      "vendor": "Posh and Lavish",
+      "totalVariants": 6,
+      "matchedVariants": 5,
+      "changedVariants": 5,
+      "reviewVariants": 1,
+      "sourceUrl": "https://www.poshandlavish.com/products"
+    },
+    {
+      "handle": "serta-icomfortpro-mattress",
+      "title": "Serta iComfortPro Mattress",
+      "vendor": "Serta",
+      "totalVariants": 6,
+      "matchedVariants": 0,
+      "changedVariants": 0,
+      "reviewVariants": 6,
+      "sourceUrl": "https://www.serta.com/collections/mattresses"
+    },
+    {
+      "handle": "serta-icomfort-mattress",
+      "title": "Serta iComfort Mattress",
+      "vendor": "Serta",
+      "totalVariants": 6,
+      "matchedVariants": 0,
+      "changedVariants": 0,
+      "reviewVariants": 6,
+      "sourceUrl": "https://www.serta.com/collections/mattresses"
+    },
+    {
+      "handle": "serta-cascade-ridge-plush",
+      "title": "Serta Cascade Ridge Plush",
+      "vendor": "Serta",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.serta.com/collections/mattresses"
+    },
+    {
+      "handle": "serta-cascade-range-plush-pillow-top",
+      "title": "Serta Cascade Range Plush Pillow Top",
+      "vendor": "Serta",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.serta.com/collections/mattresses"
+    },
+    {
+      "handle": "serta-cascade-canyon-medium",
+      "title": "Serta Cascade Canyon Medium",
+      "vendor": "Serta",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.serta.com/collections/mattresses"
+    },
+    {
+      "handle": "serta-cascade-canyon-firm",
+      "title": "Serta Cascade Canyon Firm",
+      "vendor": "Serta",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.serta.com/collections/mattresses"
+    },
+    {
+      "handle": "dreamcloud-ultra-memory-foam",
+      "title": "DreamCloud Ultra Memory Foam",
+      "vendor": "DreamCloud",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.dreamcloudsleep.com/mattresses"
+    },
+    {
+      "handle": "dreamcloud-ultra-hybrid",
+      "title": "DreamCloud Ultra Hybrid",
+      "vendor": "DreamCloud",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.dreamcloudsleep.com/mattresses"
+    },
+    {
+      "handle": "dreamcloud-luxe-memory-foam",
+      "title": "DreamCloud Luxe Memory Foam",
+      "vendor": "DreamCloud",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.dreamcloudsleep.com/mattresses"
+    },
+    {
+      "handle": "dreamcloud-luxe-hybrid",
+      "title": "DreamCloud Luxe Hybrid",
+      "vendor": "DreamCloud",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.dreamcloudsleep.com/mattresses"
+    },
+    {
+      "handle": "dreamcloud-premier-memory-foam",
+      "title": "DreamCloud Premier Memory Foam",
+      "vendor": "DreamCloud",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.dreamcloudsleep.com/mattresses"
+    },
+    {
+      "handle": "dreamcloud-premier-hybrid",
+      "title": "DreamCloud Premier Hybrid",
+      "vendor": "DreamCloud",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.dreamcloudsleep.com/mattresses"
+    },
+    {
+      "handle": "dreamcloud-classic-memory-foam",
+      "title": "DreamCloud Classic Memory Foam",
+      "vendor": "DreamCloud",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.dreamcloudsleep.com/mattresses"
+    },
+    {
+      "handle": "dreamcloud-classic-hybrid",
+      "title": "DreamCloud Classic Hybrid",
+      "vendor": "DreamCloud",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.dreamcloudsleep.com/mattresses"
+    },
+    {
+      "handle": "nectar-kids-mattress",
+      "title": "Nectar Kids Mattress",
+      "vendor": "Nectar",
+      "totalVariants": 3,
+      "matchedVariants": 2,
+      "changedVariants": 2,
+      "reviewVariants": 1,
+      "sourceUrl": "https://www.nectarsleep.com/mattresses"
+    },
+    {
+      "handle": "nectar-ultra-hybrid",
+      "title": "Nectar Ultra Hybrid",
+      "vendor": "Nectar",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.nectarsleep.com/mattresses"
+    },
+    {
+      "handle": "nectar-ultra-memory-foam",
+      "title": "Nectar Ultra Memory Foam",
+      "vendor": "Nectar",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.nectarsleep.com/mattresses"
+    },
+    {
+      "handle": "nectar-luxe-hybrid",
+      "title": "Nectar Luxe Hybrid",
+      "vendor": "Nectar",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.nectarsleep.com/mattresses"
+    },
+    {
+      "handle": "nectar-luxe-memory-foam",
+      "title": "Nectar Luxe Memory Foam",
+      "vendor": "Nectar",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.nectarsleep.com/mattresses"
+    },
+    {
+      "handle": "nectar-premier-hybrid",
+      "title": "Nectar Premier Hybrid",
+      "vendor": "Nectar",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.nectarsleep.com/mattresses"
+    },
+    {
+      "handle": "nectar-premier-memory-foam",
+      "title": "Nectar Premier Memory Foam",
+      "vendor": "Nectar",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.nectarsleep.com/mattresses"
+    },
+    {
+      "handle": "nectar-classic-hybrid",
+      "title": "Nectar Classic Hybrid",
+      "vendor": "Nectar",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.nectarsleep.com/mattresses"
+    },
+    {
+      "handle": "nectar-classic-memory-foam",
+      "title": "Nectar Classic Memory Foam",
+      "vendor": "Nectar",
+      "totalVariants": 6,
+      "matchedVariants": 6,
+      "changedVariants": 6,
+      "reviewVariants": 0,
+      "sourceUrl": "https://www.nectarsleep.com/mattresses"
+    }
+  ]
+}

@@ -62,7 +62,7 @@
   .helix-btn-primary {
     display: inline-flex; align-items: center; gap: 8px;
     background: #f2b705; color: #0f172a; padding: 13px 28px;
-    border-radius: 6px; text-decoration: none; font-weight: 800; font-size: 14px;
+    border-radius: 7px; text-decoration: none; font-weight: 800; font-size: 14px;
     transition: background 0.2s;
   }
   .helix-btn-primary:hover { background: #ffd24d; }
@@ -70,7 +70,7 @@
     display: inline-flex; align-items: center; gap: 8px;
     border: 1px solid rgba(255,255,255,0.35); background: rgba(255,255,255,0.1);
     backdrop-filter: blur(8px); color: white; padding: 13px 24px;
-    border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 14px;
+    border-radius: 7px; text-decoration: none; font-weight: 700; font-size: 14px;
     transition: background 0.2s, border-color 0.2s;
   }
   .helix-btn-secondary:hover { background: rgba(255,255,255,0.2); border-color: rgba(255,255,255,0.6); }
@@ -110,46 +110,47 @@
   @media (max-width: 860px) { .helix-tier-header { grid-template-columns: 1fr !important; } }
   .helix-tier-header__right { background: white; border: 1px solid #e2e8f0; border-radius: 10px; padding: 20px; }
   .helix-tier-header__right p { font-size: 14px; font-weight: 600; color: #475569; line-height: 1.65; margin: 0; }
-  .section-label { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.22em; color: #cf2333; margin-bottom: 8px; }
+  .section-label { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.22em; color: #966900; margin-bottom: 8px; }
   .helix-tier-header h2 { font-size: clamp(28px, 3.5vw, 42px); font-weight: 900; color: #0f172a; line-height: 1.05; letter-spacing: -0.02em; margin: 0; }
   .helix-tier-header p { font-size: 16px; color: #64748b; line-height: 1.6; margin-top: 12px; }
   .helix-tier-cards { max-width: 1300px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
   @media (max-width: 860px) { .helix-tier-cards { grid-template-columns: 1fr !important; } }
   .helix-tier-card {
-    background: white; border: 2px solid #e2e8f0; border-radius: 12px;
+    background: white; border: 1px solid #d9d5cc; border-radius: 10px;
     overflow: hidden; text-align: left; cursor: pointer;
     transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
     display: block; text-decoration: none;
   }
   .helix-tier-card:hover {
-    border-color: #cf2333; transform: translateY(-4px);
-    box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+    border-color: #aab2bd; transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(22,43,73,.10);
   }
   .helix-tier-card.active {
-    border-color: #cf2333; box-shadow: 0 0 0 4px rgba(207,35,51,0.12);
+    border-color: #b78a20; box-shadow: 0 0 0 3px rgba(242,183,5,.15);
   }
-  .helix-tier-card__img { position: relative; aspect-ratio: 16/10; background: #f1f3f6; overflow: hidden; }
+  .helix-tier-card__img { position: relative; aspect-ratio: 16/10; background: #f1f3f6; border-bottom: 1px solid #d9d5cc; overflow: hidden; }
   .helix-tier-card__img img { width: 100%; height: 100%; object-fit: contain; padding: 20px; transition: transform 0.4s; }
   .helix-tier-card:hover .helix-tier-card__img img { transform: scale(1.04); }
   .helix-tier-card__body { padding: 20px; }
   .helix-tier-card__name { font-size: 28px; font-weight: 900; color: #0f172a; letter-spacing: -0.01em; margin-bottom: 4px; }
-  .helix-tier-card__price { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; color: #cf2333; margin-bottom: 10px; }
+  .helix-tier-card__price { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; color: #7b5a08; margin-bottom: 10px; }
   .helix-tier-card__summary { font-size: 13px; color: #475569; line-height: 1.55; margin-bottom: 12px; }
   .helix-tier-card__best-for {
     background: #f7f6f1; padding: 8px 12px; border-radius: 6px;
     font-size: 11px; font-weight: 700; color: #334155; line-height: 1.5;
   }
+  .helix-tier-card__best-for::before { color: #966900; content: "✓"; font-weight: 900; margin-right: 6px; }
   .helix-tier-card__selector {
     display: inline-block; padding: 8px 16px; border-radius: 6px;
     font-size: 12px; font-weight: 800; margin-top: 12px; background: #0f172a; color: white;
     transition: background 0.2s;
   }
-  .helix-tier-card:hover .helix-tier-card__selector { background: #cf2333; }
+  .helix-tier-card:hover .helix-tier-card__selector { background: #29466d; }
   /* Brand story */
   .helix-story { background: white; padding: 64px 24px; border-top: 1px solid #e2e8f0; }
   .helix-story__inner { max-width: 1300px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1.3fr; gap: 48px; align-items: center; }
   @media (max-width: 860px) { .helix-story__inner { grid-template-columns: 1fr !important; } }
-  .helix-story__img { position: relative; aspect-ratio: 16/10; border-radius: 12px; overflow: hidden; background: #f1f3f6; }
+  .helix-story__img { position: relative; aspect-ratio: 16/10; border: 1px solid #d9d5cc; border-radius: 10px; box-shadow: 0 10px 26px rgba(22,43,73,.08); overflow: hidden; background: #f1f3f6; }
   .helix-story__img img { width: 100%; height: 100%; object-fit: cover; }
   .helix-story__columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px; }
   @media (max-width: 640px) { .helix-story__columns { grid-template-columns: 1fr !important; } }
@@ -260,7 +261,7 @@
           <div class="helix-tier-card__name">Core</div>
           <div class="helix-tier-card__price">Original build</div>
           <p class="helix-tier-card__summary">The full Helix experience at entry pricing. 6 comfort feels + Helix Plus. 11–12" hybrid profiles. Your choice of GlacioTex cooling upgrade.</p>
-          <div class="helix-tier-card__best-for">✅ Best value · First serious upgrade · Clear firmness matching</div>
+          <div class="helix-tier-card__best-for">Best value · First serious upgrade · Clear firmness matching</div>
           <span class="helix-tier-card__selector">Shop Core →</span>
         </div>
       </a>
@@ -288,7 +289,7 @@
           <div class="helix-tier-card__name">Elite</div>
           <div class="helix-tier-card__price">Premium build</div>
           <p class="helix-tier-card__summary">Tallest Helix build with GlacioTex™ cooling cover, 2" pillow top, and 6-layer foam stack. 16" profiles.</p>
-          <div class="helix-tier-card__best-for">✅ Premium comfort · Maximum cooling · Highest-support comparison</div>
+          <div class="helix-tier-card__best-for">Premium comfort · Maximum cooling · Highest-support comparison</div>
           <span class="helix-tier-card__selector">Shop Elite →</span>
         </div>
       </a>

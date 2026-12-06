@@ -1,108 +1,132 @@
 <!-- Section: hero -->
+<section class="dm-hero" aria-labelledby="DmHeroTitle-{{ section.id }}">
+  <div class="dm-hero__grid">
+    <div class="dm-hero__content">
+      <p class="dm-hero__eyebrow">Bowling Green, KY — Locally owned &amp; operated</p>
+      <h1 id="DmHeroTitle-{{ section.id }}">Shop premium mattresses for less in Bowling Green.</h1>
+      <p class="dm-hero__intro">Try Helix, Puffy, Nectar, DreamCloud, Naturepedic, and more in person. Get honest local help, flexible financing, and delivery options from a family-owned mattress store.</p>
+      <div class="dm-hero__buttons">
+        <a class="dm-hero__button dm-hero__button--primary" href="{{ routes.collections_url }}">Shop Mattresses</a>
+        <a class="dm-hero__button dm-hero__button--secondary" href="{{ routes.root_url }}pages/locations">Visit a Showroom</a>
+      </div>
+    </div>
+
+    <div class="dm-hero__image">
+      <img
+        src="{{ 'hero-couple.jpg' | asset_img_url: '1200x' }}"
+        srcset="{{ 'hero-couple.jpg' | asset_img_url: '640x' }} 640w, {{ 'hero-couple.jpg' | asset_img_url: '960x' }} 960w, {{ 'hero-couple.jpg' | asset_img_url: '1200x' }} 1200w, {{ 'hero-couple.jpg' | asset_img_url: '1600x' }} 1600w"
+        sizes="(max-width: 768px) calc(100vw - 32px), 54vw"
+        alt="Couple relaxing on a mattress"
+        width="2048"
+        height="1936"
+        fetchpriority="high"
+      >
+      <div class="dm-hero__caption">
+        <p>Compare in person</p>
+        <span>Visit our showroom to compare brands side by side.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <style>
+  .dm-hero {
+    background: #ffffff;
+    padding: 52px 20px;
+  }
+  .dm-hero__grid {
+    align-items: center;
+    display: grid;
+    gap: 48px;
+    grid-template-columns: .92fr 1.08fr;
+    margin: 0 auto;
+    max-width: 1200px;
+  }
+  .dm-hero__eyebrow {
+    color: #966900;
+    font: 800 12px/1.3 'Inter', 'Segoe UI', sans-serif;
+    letter-spacing: .18em;
+    margin: 0 0 14px;
+    text-transform: uppercase;
+  }
+  .dm-hero__content h1 {
+    color: #0f172a;
+    font: 800 clamp(34px, 4.2vw, 56px)/1.02 'Inter', 'Segoe UI', sans-serif;
+    letter-spacing: -.03em;
+    margin: 0 0 18px;
+  }
+  .dm-hero__intro {
+    color: #526071;
+    font: 400 17px/1.65 'Inter', 'Segoe UI', sans-serif;
+    margin: 0 0 28px;
+    max-width: 560px;
+  }
+  .dm-hero__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .dm-hero__button {
+    align-items: center;
+    border-radius: 7px;
+    display: inline-flex;
+    font: 750 15px/1 'Inter', 'Segoe UI', sans-serif;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 24px;
+    text-decoration: none;
+    transition: background .2s ease, border-color .2s ease, transform .2s ease;
+  }
+  .dm-hero__button:hover { transform: translateY(-1px); }
+  .dm-hero__button--primary { background: #f2b705; color: #162b49; }
+  .dm-hero__button--primary:hover { background: #e5aa00; }
+  .dm-hero__button--secondary { background: #ffffff; border: 1px solid #c9ced6; color: #162b49; }
+  .dm-hero__button--secondary:hover { border-color: #162b49; }
+  .dm-hero__image {
+    background: #f5f3ee;
+    border: 1px solid #d9d5cc;
+    border-radius: 10px;
+    box-shadow: 0 14px 36px rgba(22,43,73,.10);
+    overflow: hidden;
+    position: relative;
+  }
+  .dm-hero__image > img {
+    display: block;
+    height: auto;
+    width: 100%;
+  }
+  .dm-hero__caption {
+    backdrop-filter: blur(8px);
+    background: rgba(15,23,42,.72);
+    border-left: 3px solid #f2b705;
+    border-radius: 0 7px 7px 0;
+    bottom: 18px;
+    left: 18px;
+    max-width: calc(100% - 36px);
+    padding: 12px 16px;
+    position: absolute;
+  }
+  .dm-hero__caption p {
+    color: #f2b705;
+    font: 800 11px/1.2 'Inter', 'Segoe UI', sans-serif;
+    letter-spacing: .16em;
+    margin: 0 0 4px;
+    text-transform: uppercase;
+  }
+  .dm-hero__caption span {
+    color: #ffffff;
+    font: 500 14px/1.4 'Inter', 'Segoe UI', sans-serif;
+  }
   @media (max-width: 768px) {
-    .dm-hero-grid {
-      grid-template-columns: 1fr !important;
-      gap: 24px !important;
-    }
-    .dm-hero-image {
-      margin-top: 4px;
-      min-height: 0 !important;
-      order: 0 !important;
-    }
-    .dm-hero-content > a:first-child { display: none !important; }
-    .dm-hero-image > img {
-      max-height: 310px;
-      object-fit: cover;
-      object-position: center 38%;
-    }
-    .dm-hero-content h1 {
-      font-size: clamp(26px, 7vw, 36px) !important;
-    }
-    .dm-hero-buttons {
-      flex-wrap: wrap !important;
-      overflow-x: visible !important;
-    }
-    .dm-hero-buttons a {
-      flex: 1 1 auto;
-      min-width: 0;
-      white-space: normal !important;
-      text-align: center;
-      font-size: 13px !important;
-      padding: 11px 16px !important;
-    }
-    .dm-hero-trust {
-      flex-wrap: wrap !important;
-      gap: 0 !important;
-    }
-    .dm-hero-trust > div {
-      flex: 1 1 50% !important;
-      padding: 8px 10px !important;
-      border-right: none !important;
-      box-sizing: border-box;
-    }
-    .dm-hero-trust > div:first-child {
-      border-bottom: 1px solid #e2e8f0;
-    }
-    .dm-hero-trust > div:nth-child(2) {
-      border-bottom: 1px solid #e2e8f0;
-      border-right: 1px solid #e2e8f0 !important;
-    }
-    .dm-hero-trust > div:nth-child(3) {
-      flex: 1 1 100% !important;
-      padding-top: 10px !important;
-    }
-    .dm-hero-trust p {
-      font-size: 11px !important;
-    }
-    .dm-hero-trust p:first-child {
-      font-size: 12px !important;
-    }
+    .dm-hero { padding: 34px 16px 38px; }
+    .dm-hero__grid { gap: 26px; grid-template-columns: 1fr; }
+    .dm-hero__content h1 { font-size: clamp(30px, 8.5vw, 40px); }
+    .dm-hero__intro { font-size: 16px; margin-bottom: 22px; }
+    .dm-hero__buttons { display: grid; grid-template-columns: 1fr 1fr; }
+    .dm-hero__button { font-size: 13px; min-height: 46px; padding: 0 12px; }
+    .dm-hero__image { border-radius: 8px; box-shadow: 0 10px 26px rgba(22,43,73,.09); }
+    .dm-hero__image > img { max-height: 330px; object-fit: cover; object-position: center 38%; }
+    .dm-hero__caption { bottom: 12px; left: 12px; max-width: calc(100% - 24px); padding: 10px 12px; }
+    .dm-hero__caption span { font-size: 12px; }
   }
 </style>
-<div style="background: white; padding: 32px 20px;">
-<div class="dm-hero-grid" style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 40px; align-items: center;">
-<div class="dm-hero-content">
-<a href="{{ routes.root_url }}" style="display: block; margin-bottom: 24px;">
-  <img src="{{ 'dm-store-logo.png' | asset_url }}" alt="Discount Mattress" width="3305" height="561" style="max-width: 100%; width: auto; height: auto; max-height: 60px;">
-</a>
-<p style="font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.24em; color: #cf2333; margin: 0 0 16px 0; font-family: 'Inter', 'Segoe UI', sans-serif;">Bowling Green, KY — Locally owned &amp; operated</p>
-<h1 style="font-size: clamp(32px, 4.5vw, 64px); font-weight: 800; color: #0f172a; line-height: 0.95; letter-spacing: -0.02em; margin: 0 0 16px 0; font-family: 'Inter', 'Segoe UI', sans-serif;">Shop premium mattresses for less in Bowling Green.</h1>
-<p style="font-size: 17px; font-weight: 400; color: #475569; line-height: 1.6; margin: 0 0 24px 0; max-width: 560px; font-family: 'Inter', 'Segoe UI', sans-serif;">Try Helix, Puffy, Nectar, DreamCloud, Naturepedic, and more in person. Get honest local help, flexible financing, and delivery options from a family-owned mattress store.</p>
-<div class="dm-hero-buttons" style="display: flex; gap: 10px; flex-wrap: nowrap; overflow-x: auto;">
-<a href="{{ routes.collections_url }}" style="display: inline-flex; align-items: center; justify-content: center; background: #f2b705; color: #0f172a; padding: 13px 24px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 15px; white-space: nowrap; font-family: 'Inter', 'Segoe UI', sans-serif;">Shop Mattresses</a>
-<a href="{{ routes.root_url }}pages/locations" style="display: inline-flex; align-items: center; justify-content: center; border: 1px solid #cbd5e1; background: white; color: #0f172a; padding: 13px 24px; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 15px; white-space: nowrap; font-family: 'Inter', 'Segoe UI', sans-serif;">Visit a Showroom</a>
-</div>
-<div class="dm-hero-trust" style="display: flex; gap: 0; margin-top: 24px; border-top: 1px solid #e2e8f0; padding-top: 20px;">
-<div style="flex: 1; text-align: center; padding: 0 16px; border-right: 1px solid #e2e8f0;">
-<p style="font-weight: 700; font-size: 14px; margin: 0 0 4px 0; color: #0f172a; font-family: 'Inter', 'Segoe UI', sans-serif;">Top online brands</p>
-<p style="font-size: 12px; margin: 0; color: #64748b; font-family: 'Inter', 'Segoe UI', sans-serif;">Call to confirm floor models</p>
-</div>
-<div style="flex: 1; text-align: center; padding: 0 16px; border-right: 1px solid #e2e8f0;">
-<p style="font-weight: 700; font-size: 14px; margin: 0 0 4px 0; color: #0f172a; font-family: 'Inter', 'Segoe UI', sans-serif;">Financing options</p>
-<p style="font-size: 12px; margin: 0; color: #64748b; font-family: 'Inter', 'Segoe UI', sans-serif;">Flexible payment options</p>
-</div>
-<div style="flex: 1; text-align: center; padding: 0 16px;">
-<p style="font-weight: 700; font-size: 14px; margin: 0 0 4px 0; color: #0f172a; font-family: 'Inter', 'Segoe UI', sans-serif;">Delivery &amp; pickup</p>
-<p style="font-size: 12px; margin: 0; color: #64748b; font-family: 'Inter', 'Segoe UI', sans-serif;">Ask what works for your order</p>
-</div>
-</div>
-</div>
-<div class="dm-hero-image" style="position: relative;">
-  <img
-    src="{{ 'hero-couple.jpg' | asset_img_url: '1200x' }}"
-    srcset="{{ 'hero-couple.jpg' | asset_img_url: '640x' }} 640w, {{ 'hero-couple.jpg' | asset_img_url: '960x' }} 960w, {{ 'hero-couple.jpg' | asset_img_url: '1200x' }} 1200w, {{ 'hero-couple.jpg' | asset_img_url: '1600x' }} 1600w"
-    sizes="(max-width: 768px) 100vw, 54vw"
-    alt="Couple relaxing on a mattress"
-    width="2048"
-    height="1936"
-    fetchpriority="high"
-    style="width: 100%; height: auto; border-radius: 0; display: block;"
-  >
-  <div style="position: absolute; bottom: 20px; left: 20px; background: rgba(0,0,0,0.5); padding: 12px 20px; border-left: 3px solid #f2b705;">
-    <p style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em; color: #f2b705; margin: 0 0 4px 0; font-family: 'Inter', 'Segoe UI', sans-serif;">COMPARE IN PERSON</p>
-    <p style="font-size: 14px; font-weight: 400; color: white; margin: 0; opacity: 0.9; font-family: 'Inter', 'Segoe UI', sans-serif;">Visit our showroom to compare brands side by side.</p>
-  </div>
-</div>
-</div>
-</div>
